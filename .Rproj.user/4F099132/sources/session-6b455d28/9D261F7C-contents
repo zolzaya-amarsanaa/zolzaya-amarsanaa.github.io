@@ -1,0 +1,36 @@
+project:
+  type: website
+  resources:
+    - "cv/*.pdf"
+    - "images/inaturalist.png"
+    
+website:
+  title: "Home"
+  search: false    
+  open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
+  page-footer: 
+   left: "© 2026 Zolzaya Amarsanaa"
+   right: Made with [R](https://www.r-project.org/) and [Quarto](https://quarto.org/)
+
+  navbar:
+    title: Zolzaya Amarsanaa
+    left:
+      - text: About
+        href: index.qmd
+      - text: Research
+        href: research_page/index.qmd
+        # icon: binoculars
+      - text: CV
+        href: cv/index.qmd
+    right:
+      - icon: envelope
+        aria-label: E-mail
+        href: "mailto:zolzaya.amarsanaa13@gmail.com"
+      - text: "iNaturalist"
+        href: https://www.inaturalist.org/people/8645824
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles.scss]
+      dark: [cosmo, theme-dark.scss]

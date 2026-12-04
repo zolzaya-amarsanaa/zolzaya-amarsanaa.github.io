@@ -1,0 +1,9 @@
+_site/
+/.quarto/
+
+git init
+git add .
+git commit -m "First commit"
+git branch -M main
+git remote add origin https://github.com/zolzaya-amarsanaa/zolzaya-amarsanaa.github.io
+git push -u origin main

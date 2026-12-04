@@ -1,0 +1,21 @@
+---
+title: "About me"
+title-block-banner: "darkgreen"
+#subtitle: "Data Scientist"
+# `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
+image: profile.jpg
+about: # https://quarto.org/docs/websites/website-about.html
+  template: solana
+  image-width: 20em
+  links:
+    - icon: github
+      text: Github
+      href: https://github.com/zolzaya-13
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/zolzaya13/
+---
+
+Born and raised in Mongolia and recently completed a Master's degree in the Koerner Biodiversity Lab at the University of North Carolina at Greensboro.
+
+My thesis research focused primarily on understanding how large herbivores impact the forage quality of grasslands globally through changes in the traits of plant community composition.

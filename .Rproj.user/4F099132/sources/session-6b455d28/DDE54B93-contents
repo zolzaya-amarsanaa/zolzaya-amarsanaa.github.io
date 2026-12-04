@@ -1,0 +1,20 @@
+---
+title: "Curriculum vitæ"
+description: "Zolzaya's CV"
+date: 2026-12-01
+title-block-banner: "darkgreen"
+published-title: "CV last updated"
+cv:
+  pdf: "2026-12-01_Amarsanaa-cv.pdf"
+body-classes: hide-desc
+---
+
+```{=html}
+<p class="text-center">
+  <a class="btn btn-primary btn-lg cv-download" href="{{< meta cv.pdf >}}" target="_blank">
+    <i class="bi bi-file-earmark-arrow-down"></i>&ensp;Download current CV
+  </a>
+</p>
+
+<iframe class="pdf-embed" src="{{< meta cv.pdf >}}"></iframe>
+```
