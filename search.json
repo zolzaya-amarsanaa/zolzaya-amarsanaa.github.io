@@ -42,23 +42,65 @@
     "text": "Warning: package 'leaflet' was built under R version 4.6.2"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "About me",
+    "objectID": "publication/index.html",
+    "href": "publication/index.html",
+    "title": "Publication",
     "section": "",
-    "text": "About me\n\n\n\n\nHello, I am Zola! I’m an ecologist from Mongolia who studies how large herbivores shape grassland vegetation. I recently completed a Master’s degree in the Koerner Biodiversity Lab at the University of North Carolina at Greensboro.\nI grew up in Mongolia and earned my Bachelor’s and Master’s degrees in Ecology at the National University of Mongolia. There I gained broad field experience, from birds and small mammals to freshwater invertebrates and soils.\nYou can read more about my work on the Research page, browse my Fieldwork, or get in touch.\nOutside research, I enjoy cooking, spending time outdoors with my family, and trying new hobbies."
+    "text": "Publication\n\n\nPublications coming soon. Stay tuned!"
   },
   {
-    "objectID": "fieldwork_photos/fieldwork/trans_gobi/index.html",
-    "href": "fieldwork_photos/fieldwork/trans_gobi/index.html",
-    "title": "Biodiversity summer training course, Trans Gobi Desert",
+    "objectID": "fieldwork_photos/index.html",
+    "href": "fieldwork_photos/index.html",
+    "title": "Fieldwork",
     "section": "",
-    "text": "Role: Research assistant\nOrganization: Department of Biology, National University of Mongolia\nProject: Summer training course on biodiversity in Trans-Altai Gobi Desert of Mongolia\nWhen: May - June 2021\nWhere: Trans-Altai Gobi Desert, Southwest of Mongolia\nWhat I did: Took water samples and and measured water quality at the freshwater springs and desert oases."
+    "text": "Konza Prairie Biological Station, Kansas\n\n\n\nUSA\n\nPlants\n\nSoil\n\n\n\nAssisting with soil sampling and plant community surveys on the tallgrass prairie.\n\n\n\n\n\n\n\n\n\n\n\n\nSTEPP-NET: small mammal sampling\n\n\n\nMongolia\n\nSmall mammals\n\n\n\nSmall mammal field sampling and specimen processing for the Steppe Parasite Networks project.\n\n\n\n\n\n\n\n\n\n\n\n\nAquatic macroinvertebrates of Great Burkhan Khaldun\n\n\n\nMongolia\n\nFreshwater\n\n\n\nSampling macroinvertebrates and measuring water quality in the Great Burkhan Khaldun sacred landscape.\n\n\n\n\n\n\n\n\n\n\n\n\nBiodiversity summer training course, Trans Gobi Desert\n\n\n\nMongolia\n\nTraining\n\n\n\nSummer training course on biodiversity in the Trans Gobi Desert of Mongolia.\n\n\n\n\n\n\n\n\n\n\n\n\nKhurkh Bird Ringing Station, fall season\n\n\n\nMongolia\n\nBirds\n\n\n\nBanding passerine birds during the fall season at the Khurkh Bird Ringing Station.\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "fieldwork_photos/fieldwork/trans_gobi/index.html#photos",
-    "href": "fieldwork_photos/fieldwork/trans_gobi/index.html#photos",
-    "title": "Biodiversity summer training course, Trans Gobi Desert",
+    "objectID": "fieldwork_photos/fieldwork/steppnet/index.html",
+    "href": "fieldwork_photos/fieldwork/steppnet/index.html",
+    "title": "STEPP-NET: small mammal sampling",
+    "section": "",
+    "text": "Role: Research assistant\nOrganization: Collaboration of U.S. and Mongolian Research institutions\nProject: Steppe Parasite Networks (STEPP-NET)\nWhen: June - July 2023\nWhere: Mongolia\nWhat I did: Small mammal field sampling and specimen processing."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/steppnet/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/steppnet/index.html#photos",
+    "title": "STEPP-NET: small mammal sampling",
+    "section": "Photos",
+    "text": "Photos"
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/KBRS/index.html",
+    "href": "fieldwork_photos/fieldwork/KBRS/index.html",
+    "title": "Khurkh Bird Ringing Station, fall season",
+    "section": "",
+    "text": "Role: Passerine bird bander, research assistant\nOrganization: Wildlife Science and Conservation Center of Mongolia\nProject: Fall Season of Khurkh Bird Ringing Station\nWhen: August 2020\nWhere: Khurkh Bird Ringing Station, Khentii Province, Mongolia\nWhat I did: Banded (ringed) passerine birds at the ringing station.\nThis was my first fieldwork, and it’s where I began to enjoy my major. I held a wild bird in my hand for the first time, and I learned the basics of scientific species names and of long-term monitoring and conservation. I also saw predation up close: small birds caught in the nets were sometimes eaten while still entangled, which fascinated me."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/KBRS/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/KBRS/index.html#photos",
+    "title": "Khurkh Bird Ringing Station, fall season",
+    "section": "Photos",
+    "text": "Photos"
+  },
+  {
+    "objectID": "cv/index.html",
+    "href": "cv/index.html",
+    "title": "Curriculum vitæ",
+    "section": "",
+    "text": "Download current CV"
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html",
+    "href": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html",
+    "title": "Aquatic macroinvertebrates of Great Burkhan Khaldun",
+    "section": "",
+    "text": "Role: Research assistant\nOrganization: Administration Office of the World Heritage Great Burkhan Khaldun and its Surrounding Sacred Landscape\nProject: Community structure of aquatic macroinvertebrates in Great Burkhan Khaldun Mountain and its surrounding sacred landscape\nWhen: September 2021\nWhere: Great Burkhan Khaldun Mountain and its surrounding sacred landscape, Mongolia\nWhat I did: Collected macroinvertebrate samples and measured water quality."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html#photos",
+    "title": "Aquatic macroinvertebrates of Great Burkhan Khaldun",
     "section": "Photos",
     "text": "Photos"
   },
@@ -77,60 +119,25 @@
     "text": "Photos"
   },
   {
-    "objectID": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html",
-    "href": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html",
-    "title": "Aquatic macroinvertebrates of Great Burkhan Khaldun",
+    "objectID": "fieldwork_photos/fieldwork/trans_gobi/index.html",
+    "href": "fieldwork_photos/fieldwork/trans_gobi/index.html",
+    "title": "Biodiversity summer training course, Trans Gobi Desert",
     "section": "",
-    "text": "Role: Research assistant\nOrganization: Administration Office of the World Heritage Great Burkhan Khaldun and its Surrounding Sacred Landscape\nProject: Community structure of aquatic macroinvertebrates in Great Burkhan Khaldun Mountain and its surrounding sacred landscape\nWhen: September 2021\nWhere: Great Burkhan Khaldun Mountain and its surrounding sacred landscape, Mongolia\nWhat I did: Collected macroinvertebrate samples and measured water quality."
+    "text": "Role: Research assistant\nOrganization: Department of Biology, National University of Mongolia\nProject: Summer training course on biodiversity in Trans-Altai Gobi Desert of Mongolia\nWhen: May - June 2021\nWhere: Trans-Altai Gobi Desert, Southwest of Mongolia\nWhat I did: Took water samples and and measured water quality at the freshwater springs and desert oases."
   },
   {
-    "objectID": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html#photos",
-    "href": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html#photos",
-    "title": "Aquatic macroinvertebrates of Great Burkhan Khaldun",
+    "objectID": "fieldwork_photos/fieldwork/trans_gobi/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/trans_gobi/index.html#photos",
+    "title": "Biodiversity summer training course, Trans Gobi Desert",
     "section": "Photos",
     "text": "Photos"
   },
   {
-    "objectID": "cv/index.html",
-    "href": "cv/index.html",
-    "title": "Curriculum vitæ",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About me",
     "section": "",
-    "text": "Download current CV"
-  },
-  {
-    "objectID": "fieldwork_photos/fieldwork/KBRS/index.html",
-    "href": "fieldwork_photos/fieldwork/KBRS/index.html",
-    "title": "Khurkh Bird Ringing Station, fall season",
-    "section": "",
-    "text": "Role: Passerine bird bander, research assistant\nOrganization: Wildlife Science and Conservation Center of Mongolia\nProject: Fall Season of Khurkh Bird Ringing Station\nWhen: August 2020\nWhere: Khurkh Bird Ringing Station, Khentii Province, Mongolia\nWhat I did: Banded (ringed) passerine birds at the ringing station.\nThis was my first fieldwork, and it’s where I began to enjoy my major. I held a wild bird in my hand for the first time, and I learned the basics of scientific species names and of long-term monitoring and conservation. I also saw predation up close: small birds caught in the nets were sometimes eaten while still entangled, which fascinated me."
-  },
-  {
-    "objectID": "fieldwork_photos/fieldwork/KBRS/index.html#photos",
-    "href": "fieldwork_photos/fieldwork/KBRS/index.html#photos",
-    "title": "Khurkh Bird Ringing Station, fall season",
-    "section": "Photos",
-    "text": "Photos"
-  },
-  {
-    "objectID": "fieldwork_photos/fieldwork/steppnet/index.html",
-    "href": "fieldwork_photos/fieldwork/steppnet/index.html",
-    "title": "STEPP-NET: small mammal sampling",
-    "section": "",
-    "text": "Role: Research assistant\nOrganization: Collaboration of U.S. and Mongolian Research institutions\nProject: Steppe Parasite Networks (STEPP-NET)\nWhen: June - July 2023\nWhere: Mongolia\nWhat I did: Small mammal field sampling and specimen processing."
-  },
-  {
-    "objectID": "fieldwork_photos/fieldwork/steppnet/index.html#photos",
-    "href": "fieldwork_photos/fieldwork/steppnet/index.html#photos",
-    "title": "STEPP-NET: small mammal sampling",
-    "section": "Photos",
-    "text": "Photos"
-  },
-  {
-    "objectID": "fieldwork_photos/index.html",
-    "href": "fieldwork_photos/index.html",
-    "title": "Fieldwork",
-    "section": "",
-    "text": "Konza Prairie Biological Station, Kansas\n\n\n\nUSA\n\nPlants\n\nSoil\n\n\n\nAssisting with soil sampling and plant community surveys on the tallgrass prairie.\n\n\n\n\n\n\n\n\n\n\n\n\nSTEPP-NET: small mammal sampling\n\n\n\nMongolia\n\nSmall mammals\n\n\n\nSmall mammal field sampling and specimen processing for the Steppe Parasite Networks project.\n\n\n\n\n\n\n\n\n\n\n\n\nAquatic macroinvertebrates of Great Burkhan Khaldun\n\n\n\nMongolia\n\nFreshwater\n\n\n\nSampling macroinvertebrates and measuring water quality in the Great Burkhan Khaldun sacred landscape.\n\n\n\n\n\n\n\n\n\n\n\n\nBiodiversity summer training course, Trans Gobi Desert\n\n\n\nMongolia\n\nTraining\n\n\n\nSummer training course on biodiversity in the Trans Gobi Desert of Mongolia.\n\n\n\n\n\n\n\n\n\n\n\n\nKhurkh Bird Ringing Station, fall season\n\n\n\nMongolia\n\nBirds\n\n\n\nBanding passerine birds during the fall season at the Khurkh Bird Ringing Station.\n\n\n\n\n\nNo matching items"
+    "text": "About me\n\n\n\n\nHello, I am Zola! I’m an ecologist from Mongolia who studies how large herbivores shape grassland vegetation. I recently completed a Master’s degree in the Koerner Biodiversity Lab at the University of North Carolina at Greensboro.\nI grew up in Mongolia and earned my Bachelor’s and Master’s degrees in Ecology at the National University of Mongolia. There I gained broad field experience, from birds and small mammals to freshwater invertebrates and soils.\nYou can read more about my work on the Research page, browse my Fieldwork, or get in touch.\nOutside research, I enjoy cooking, spending time outdoors with my family, and trying new hobbies.\n\n\n\nEducation\n\n \n\nFieldwork\n\n \n\nCV"
   },
   {
     "objectID": "research_page/index.html",
