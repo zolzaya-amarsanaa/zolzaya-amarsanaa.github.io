@@ -1,24 +1,94 @@
 [
   {
-    "objectID": "research_page/index.html",
-    "href": "research_page/index.html",
-    "title": "Research",
+    "objectID": "research_page/research/uncg/index.html",
+    "href": "research_page/research/uncg/index.html",
+    "title": "University of North Carolina at Greensboro",
     "section": "",
-    "text": "Does grazing make the grass greener? A global exploration of herbivore effects on forage quality in herbaceous dominated systems\nI worked a project to understand the how grazers impact the forage quality of grasslands globally through changes in the traits of plant community composition, using Grazing Exclosure (GEx) database."
+    "text": "Lab: Koerner Biodiversity Lab\nWhere: Greensboro, North Carolina, USA\nYear: 2024-2026"
   },
   {
-    "objectID": "research_page/index.html#university-of-north-carolina-at-greensboro",
-    "href": "research_page/index.html#university-of-north-carolina-at-greensboro",
-    "title": "Research",
-    "section": "",
-    "text": "Does grazing make the grass greener? A global exploration of herbivore effects on forage quality in herbaceous dominated systems\nI worked a project to understand the how grazers impact the forage quality of grasslands globally through changes in the traits of plant community composition, using Grazing Exclosure (GEx) database."
+    "objectID": "research_page/research/uncg/index.html#thesis-research",
+    "href": "research_page/research/uncg/index.html#thesis-research",
+    "title": "University of North Carolina at Greensboro",
+    "section": "Thesis research",
+    "text": "Thesis research\nDoes grazing make the grass greener? A global exploration of herbivore effects on forage quality in herbaceous dominated system\nI studied how grazers impact the forage quality of grasslands globally through changes in the traits of plant community composition, using the Grazing Exclosure (GEx) database."
   },
   {
-    "objectID": "research_page/index.html#national-university-of-mongolia",
-    "href": "research_page/index.html#national-university-of-mongolia",
-    "title": "Research",
-    "section": "National University of Mongolia:",
-    "text": "National University of Mongolia:\nI earned both my Bachelor’s and Master’s degrees in Ecology at NUM. During my studies, I participated in a variety of fieldwork across different areas, including bird ringing, freshwater invertebrate biodiversity, small mammal surveys, and soil active carbon studies.\nUndergraduate Research: In this study, I compared macroinvertebrate community metrics (species richness, diversity, and abundance) of heavily human-disturbed Toson Lake with four surrounding water bodies. Macroinvertebrate communities differed among the sites, and water quality assessments identified Toson Lake as the most polluted site, likely due to long-term intensive use.\nMaster’s Research: I investigated soil organic carbon and its labile fraction (POXC) in relation to grazing intensity in Toson Khulstai Nature Reserve, Mongolia; and found that both were highest in healthy pastures and lowest in heavily grazed areas. Moreover, POXC significantly increased from 2020 to 2021 and was consistently higher inside the protected area compared to outside."
+    "objectID": "research_page/research/uncg/index.html#pulication",
+    "href": "research_page/research/uncg/index.html#pulication",
+    "title": "University of North Carolina at Greensboro",
+    "section": "Pulication",
+    "text": "Pulication\nA manuscript based on this work is currently being finalized for submission."
+  },
+  {
+    "objectID": "research_page/research/uncg/index.html#photos",
+    "href": "research_page/research/uncg/index.html#photos",
+    "title": "University of North Carolina at Greensboro",
+    "section": "Photos",
+    "text": "Photos"
+  },
+  {
+    "objectID": "research_page/map_chunk.html",
+    "href": "research_page/map_chunk.html",
+    "title": "Home",
+    "section": "",
+    "text": "Warning: package 'leaflet' was built under R version 4.6.2"
+  },
+  {
+    "objectID": "research_page/map_chunk.html#where-ive-worked",
+    "href": "research_page/map_chunk.html#where-ive-worked",
+    "title": "Home",
+    "section": "",
+    "text": "Warning: package 'leaflet' was built under R version 4.6.2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "About me",
+    "section": "",
+    "text": "About me\n\n\n\n\nHello, I am Zola! I’m an ecologist from Mongolia who studies how large herbivores shape grassland vegetation. I recently completed a Master’s degree in the Koerner Biodiversity Lab at the University of North Carolina at Greensboro.\nI grew up in Mongolia and earned my Bachelor’s and Master’s degrees in Ecology at the National University of Mongolia. There I gained broad field experience, from birds and small mammals to freshwater invertebrates and soils.\nYou can read more about my work on the Research page, browse my Fieldwork, or get in touch.\nOutside research, I enjoy cooking, spending time outdoors with my family, and trying new hobbies."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/trans_gobi/index.html",
+    "href": "fieldwork_photos/fieldwork/trans_gobi/index.html",
+    "title": "Biodiversity summer training course, Trans Gobi Desert",
+    "section": "",
+    "text": "Role: Research assistant\nOrganization: Department of Biology, National University of Mongolia\nProject: Summer training course on biodiversity in Trans-Altai Gobi Desert of Mongolia\nWhen: May - June 2021\nWhere: Trans-Altai Gobi Desert, Southwest of Mongolia\nWhat I did: Took water samples and and measured water quality at the freshwater springs and desert oases."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/trans_gobi/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/trans_gobi/index.html#photos",
+    "title": "Biodiversity summer training course, Trans Gobi Desert",
+    "section": "Photos",
+    "text": "Photos"
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/konza/index.html",
+    "href": "fieldwork_photos/fieldwork/konza/index.html",
+    "title": "Konza Prairie Biological Station, Kansas",
+    "section": "",
+    "text": "Role: Research assistant\nOrganization: University of North Carolina at Greensboro\nProject: Field research at Konza Prairie Biological Station\nWhen: June 2025\nWhere: Konza Prairie Biological Station, Kansas, USA\nWhat I did: Helped collect soil samples and recorded plant community data for a lab member’s project."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/konza/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/konza/index.html#photos",
+    "title": "Konza Prairie Biological Station, Kansas",
+    "section": "Photos",
+    "text": "Photos"
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html",
+    "href": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html",
+    "title": "Aquatic macroinvertebrates of Great Burkhan Khaldun",
+    "section": "",
+    "text": "Role: Research assistant\nOrganization: Administration Office of the World Heritage Great Burkhan Khaldun and its Surrounding Sacred Landscape\nProject: Community structure of aquatic macroinvertebrates in Great Burkhan Khaldun Mountain and its surrounding sacred landscape\nWhen: September 2021\nWhere: Great Burkhan Khaldun Mountain and its surrounding sacred landscape, Mongolia\nWhat I did: Collected macroinvertebrate samples and measured water quality."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/burkhan_khaldun/index.html#photos",
+    "title": "Aquatic macroinvertebrates of Great Burkhan Khaldun",
+    "section": "Photos",
+    "text": "Photos"
   },
   {
     "objectID": "cv/index.html",
@@ -28,10 +98,80 @@
     "text": "Download current CV"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "About me",
+    "objectID": "fieldwork_photos/fieldwork/KBRS/index.html",
+    "href": "fieldwork_photos/fieldwork/KBRS/index.html",
+    "title": "Khurkh Bird Ringing Station, fall season",
     "section": "",
-    "text": "Born and raised in Mongolia and recently completed a Master’s degree in the Koerner Biodiversity Lab at the University of North Carolina at Greensboro.\nMy thesis research focused primarily on understanding how large herbivores impact the forage quality of grasslands globally through changes in the traits of plant community composition."
+    "text": "Role: Passerine bird bander, research assistant\nOrganization: Wildlife Science and Conservation Center of Mongolia\nProject: Fall Season of Khurkh Bird Ringing Station\nWhen: August 2020\nWhere: Khurkh Bird Ringing Station, Khentii Province, Mongolia\nWhat I did: Banded (ringed) passerine birds at the ringing station.\nThis was my first fieldwork, and it’s where I began to enjoy my major. I held a wild bird in my hand for the first time, and I learned the basics of scientific species names and of long-term monitoring and conservation. I also saw predation up close: small birds caught in the nets were sometimes eaten while still entangled, which fascinated me."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/KBRS/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/KBRS/index.html#photos",
+    "title": "Khurkh Bird Ringing Station, fall season",
+    "section": "Photos",
+    "text": "Photos"
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/steppnet/index.html",
+    "href": "fieldwork_photos/fieldwork/steppnet/index.html",
+    "title": "STEPP-NET: small mammal sampling",
+    "section": "",
+    "text": "Role: Research assistant\nOrganization: Collaboration of U.S. and Mongolian Research institutions\nProject: Steppe Parasite Networks (STEPP-NET)\nWhen: June - July 2023\nWhere: Mongolia\nWhat I did: Small mammal field sampling and specimen processing."
+  },
+  {
+    "objectID": "fieldwork_photos/fieldwork/steppnet/index.html#photos",
+    "href": "fieldwork_photos/fieldwork/steppnet/index.html#photos",
+    "title": "STEPP-NET: small mammal sampling",
+    "section": "Photos",
+    "text": "Photos"
+  },
+  {
+    "objectID": "fieldwork_photos/index.html",
+    "href": "fieldwork_photos/index.html",
+    "title": "Fieldwork",
+    "section": "",
+    "text": "Konza Prairie Biological Station, Kansas\n\n\n\nUSA\n\nPlants\n\nSoil\n\n\n\nAssisting with soil sampling and plant community surveys on the tallgrass prairie.\n\n\n\n\n\n\n\n\n\n\n\n\nSTEPP-NET: small mammal sampling\n\n\n\nMongolia\n\nSmall mammals\n\n\n\nSmall mammal field sampling and specimen processing for the Steppe Parasite Networks project.\n\n\n\n\n\n\n\n\n\n\n\n\nAquatic macroinvertebrates of Great Burkhan Khaldun\n\n\n\nMongolia\n\nFreshwater\n\n\n\nSampling macroinvertebrates and measuring water quality in the Great Burkhan Khaldun sacred landscape.\n\n\n\n\n\n\n\n\n\n\n\n\nBiodiversity summer training course, Trans Gobi Desert\n\n\n\nMongolia\n\nTraining\n\n\n\nSummer training course on biodiversity in the Trans Gobi Desert of Mongolia.\n\n\n\n\n\n\n\n\n\n\n\n\nKhurkh Bird Ringing Station, fall season\n\n\n\nMongolia\n\nBirds\n\n\n\nBanding passerine birds during the fall season at the Khurkh Bird Ringing Station.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research_page/index.html",
+    "href": "research_page/index.html",
+    "title": "Education",
+    "section": "",
+    "text": "Education\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n \n\n\n\nTitle\n\n\n\nDescription\n\n\n\n\n\n\n\n\n\n\n\nUniversity of North Carolina at Greensboro\n\n\nMS in Biology\n\n\n\n\n\n\n\n\n\nNational University of Mongolia\n\n\nBS and MS in Ecology\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research_page/research/num/index.html",
+    "href": "research_page/research/num/index.html",
+    "title": "National University of Mongolia",
+    "section": "",
+    "text": "I compared macroinvertebrate community metrics (species richness, diversity, and abundance) of the heavily human-disturbed Toson Lake with four surrounding water bodies. Macroinvertebrate communities differed among the sites, and water quality assessments identified Toson Lake as the most polluted site, likely due to long-term intensive use."
+  },
+  {
+    "objectID": "research_page/research/num/index.html#undergraduate-research-2018-2022",
+    "href": "research_page/research/num/index.html#undergraduate-research-2018-2022",
+    "title": "National University of Mongolia",
+    "section": "",
+    "text": "I compared macroinvertebrate community metrics (species richness, diversity, and abundance) of the heavily human-disturbed Toson Lake with four surrounding water bodies. Macroinvertebrate communities differed among the sites, and water quality assessments identified Toson Lake as the most polluted site, likely due to long-term intensive use."
+  },
+  {
+    "objectID": "research_page/research/num/index.html#masters-research-2022-2024",
+    "href": "research_page/research/num/index.html#masters-research-2022-2024",
+    "title": "National University of Mongolia",
+    "section": "Master’s research (2022-2024)",
+    "text": "Master’s research (2022-2024)\nI investigated soil organic carbon and its labile fraction (POXC) in relation to grazing intensity in Toson Khulstai Nature Reserve, Mongolia. Both were highest in healthy pastures and lowest in heavily grazed areas. POXC also increased significantly from 2020 to 2021 and was consistently higher inside the protected area than outside."
+  },
+  {
+    "objectID": "research_page/research/num/index.html#fieldwork-during-my-studies",
+    "href": "research_page/research/num/index.html#fieldwork-during-my-studies",
+    "title": "National University of Mongolia",
+    "section": "Fieldwork during my studies",
+    "text": "Fieldwork during my studies\nI took part in bird ringing, freshwater invertebrate biodiversity, small mammal surveys, and soil active carbon studies. See my Fieldwork page for details."
+  },
+  {
+    "objectID": "research_page/research/num/index.html#photos",
+    "href": "research_page/research/num/index.html#photos",
+    "title": "National University of Mongolia",
+    "section": "Photos",
+    "text": "Photos"
   }
 ]
