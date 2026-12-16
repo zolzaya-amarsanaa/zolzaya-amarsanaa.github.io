@@ -1,0 +1,30 @@
+---
+title: "National University of Mongolia"
+title-block-banner: "darkgreen"
+description: "BS and MS in Ecology"
+order: 2
+image: cover.PNG
+categories: [Mongolia, Freshwater, Soil]
+lightbox: true
+---
+
+## **Undergraduate research** (2018-2022)
+
+I compared macroinvertebrate community metrics (species richness, diversity, and abundance) of the heavily human-disturbed Toson Lake with four surrounding water bodies. Macroinvertebrate communities differed among the sites, and water quality assessments identified Toson Lake as the most polluted site, likely due to long-term intensive use.
+
+## **Master's research** (2022-2024)
+
+I investigated soil organic carbon and its labile fraction (POXC) in relation to grazing intensity in Toson Khulstai Nature Reserve, Mongolia. Both were highest in healthy pastures and lowest in heavily grazed areas. POXC also increased significantly from 2020 to 2021 and was consistently higher inside the protected area than outside.
+
+## **Fieldwork during my studies**
+
+I took part in bird ringing, freshwater invertebrate biodiversity, small mammal surveys, and soil active carbon studies. See my [Fieldwork](/fieldwork_photos/index.html) page for details.
+
+## Photos
+
+```{r}
+#| echo: false
+#| output: asis
+source("../gallery.R")
+gallery("photos", "grid")
+```

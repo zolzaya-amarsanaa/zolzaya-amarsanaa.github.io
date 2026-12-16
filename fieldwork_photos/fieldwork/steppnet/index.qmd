@@ -1,0 +1,24 @@
+---
+title: "STEPP-NET: small mammal sampling"
+title-block-banner: "darkgreen"
+description: "Small mammal field sampling and specimen processing for the Steppe Parasite Networks project."
+start: 2023-06-01
+image: cover.JPG
+categories: [Mongolia, Small mammals]
+---
+
+- **Role:** Research assistant
+- **Organization:** Collaboration of U.S. and Mongolian Research institutions
+- **Project:** [Steppe Parasite Networks (STEPP-NET)](https://steppnet.weebly.com/)
+- **When:** June - July 2023
+- **Where:**  Mongolia
+- **What I did:** Small mammal field sampling and specimen processing.
+
+## Photos
+
+```{r}
+#| echo: false
+#| output: asis
+source("../gallery.R")
+gallery("photos")
+```

@@ -10,27 +10,47 @@ website:
   open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
   page-footer: 
    left: "© 2026 Zolzaya Amarsanaa"
-   right: Made with [R](https://www.r-project.org/) and [Quarto](https://quarto.org/)
+   right: Made with {{< fa brands r-project >}}  and [Quarto](https://quarto.org/)
 
   navbar:
     title: Zolzaya Amarsanaa
     left:
-      - text: About
+      - text: Home
         href: index.qmd
       - text: Research
-        href: research_page/index.qmd
-        # icon: binoculars
+        menu:
+          - text: Education
+            href: research_page/index.qmd
+          - text: Publication
+            href: publication/index.qmd
+          - text: Fieldwork
+            href: fieldwork_photos/index.qmd
+    
+        # icon: binocular
       - text: CV
         href: cv/index.qmd
     right:
       - icon: envelope
         aria-label: E-mail
         href: "mailto:zolzaya.amarsanaa13@gmail.com"
+      - text: "{{< fa brands google-scholar >}}"
+        href: https://scholar.google.com/citations?hl=en&user=DmHQO60AAAAJ
+        aria-label: Google Scholar
+      - icon: github
+        href: https://github.com/zolzaya-amarsanaa
+      - icon: linkedin
+        href: https://www.linkedin.com/in/zolzaya13/
       - text: "iNaturalist"
         href: https://www.inaturalist.org/people/8645824
 
 format:
   html:
     theme:
-      light: [cosmo, styles.scss]
-      dark: [cosmo, theme-dark.scss]
+      light: [cosmo, hero.scss, theme-light.scss]
+      dark:  [cosmo, hero.scss, theme-dark.scss]
+    grid:
+      sidebar-width: 200px
+      body-width: 1200px
+      margin-width: 200px
+      gutter-width: 1.5rem
+    #include-after-body: grazer.html

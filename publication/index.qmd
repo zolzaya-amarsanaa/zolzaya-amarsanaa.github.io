@@ -1,0 +1,12 @@
+---
+title: "Publication"
+page-layout: full
+title-block-banner: "darkgreen"
+# title-block-style: none
+# body-classes: has-hero
+---
+<!-- <div class="hero hero-pub"> -->
+<!--   <h1>Publication</h1> -->
+<!-- </div>  -->
+
+Publications coming soon. Stay tuned!

@@ -1,0 +1,24 @@
+---
+title: "Biodiversity summer training course, Trans Gobi Desert"
+title-block-banner: "darkgreen"
+description: "Summer training course on biodiversity in the Trans Gobi Desert of Mongolia."
+start: 2021-05-01
+image: cover.JPG
+categories: [Mongolia, Training]
+---
+
+- **Role:** Research assistant
+- **Organization:** Department of Biology, National University of Mongolia
+- **Project:** Summer training course on biodiversity in Trans-Altai Gobi Desert of Mongolia
+- **When:** May - June 2021
+- **Where:** Trans-Altai Gobi Desert, Southwest of Mongolia
+- **What I did:** Took water samples and and measured water quality at the freshwater springs and desert oases. 
+
+## Photos
+
+```{r}
+#| echo: false
+#| output: asis
+source("../gallery.R")
+gallery("photos")
+```

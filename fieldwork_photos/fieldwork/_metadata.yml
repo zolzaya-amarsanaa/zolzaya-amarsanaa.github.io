@@ -1,0 +1,8 @@
+lightbox: true
+format:
+  html:
+    include-in-header:
+      - text: |
+          <style>
+          .quarto-title-meta { display: none; }
+          </style>

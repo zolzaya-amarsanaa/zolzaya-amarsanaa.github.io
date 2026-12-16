@@ -1,0 +1,76 @@
+/*-- scss:rules --*/
+
+/* ---------- 1. Pages with the photo banner (add body-classes: has-hero) ---------- */
+.has-hero #title-block-header { display: none; }
+
+.has-hero #quarto-content,
+.has-hero main.content {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+.has-hero #quarto-content > *,
+.has-hero main.content > * {
+  padding-top: 0 !important;
+}
+
+.has-hero .quarto-container.page-columns,
+.has-hero #quarto-content.page-columns {
+  row-gap: 0;
+}
+
+.has-hero main.content > *:first-child { margin-top: 0; }
+
+/* prevents a sideways scrollbar from the 100vw trick below */
+body { overflow-x: hidden; }
+
+/* ---------- 2. The photo banner ---------- */
+.hero {
+  /* defaults, used when a page doesn't set its own */
+  --hero-img: url("images/header.jpg");
+  --hero-pos: center 70%;
+  --hero-height: 450px;
+
+  /* darker at the bottom so the text is readable */
+  background: linear-gradient(to top, rgba(0,0,0,.6), rgba(0,0,0,.05) 60%),
+              var(--hero-img) var(--hero-pos) / cover no-repeat;
+  color: white;
+  min-height: var(--hero-height);
+
+  /* text in the bottom-left corner */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  text-align: left;
+
+  /* left padding lines the text up with the content below */
+  padding: 2rem 2rem 2.5rem max(2rem, calc((100vw - 1100px) / 2 + 1.5rem));
+
+  /* full-bleed: stretch across the whole browser window */
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  margin: 0 0 2.5rem -50vw;
+}
+
+.hero h1 { color: white; margin: 0 0 .5rem; }
+.hero p  { font-size: 1.4rem; margin: 0; }
+
+/* ---------- 3. A different photo per page ---------- */
+/* use as: <div class="hero hero-research"> */
+.hero-research {
+  --hero-img: url("images/research-banner.jpg");
+  --hero-pos: center 70%;
+}
+
+/* .hero-fieldwork {
+  --hero-img: url("images/fieldwork-banner.jpg");
+  --hero-pos: center 60%;
+  --hero-height: 350px;
+}
+
+
+/* ---------- 5. Content below the banner (About page) ---------- */
+.about-body { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+.profile-img { border-radius: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.2); }

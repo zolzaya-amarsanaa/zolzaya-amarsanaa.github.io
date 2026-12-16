@@ -1,0 +1,32 @@
+---
+title: "University of North Carolina at Greensboro"
+title-block-banner: "darkgreen"
+description: "MS in Biology"
+order: 1
+image: cover.PNG
+categories: [USA, Grasslands]
+lightbox: true
+---
+- **Lab:** [Koerner Biodiversity Lab](https://koernerlab.weebly.com/)
+- **Where:** Greensboro, North Carolina, USA
+- **Year:** 2024-2026
+
+## **Thesis research**
+
+**Does grazing make the grass greener? A global exploration of herbivore effects on forage quality in herbaceous dominated system**
+
+I studied how grazers impact the forage quality of grasslands globally through changes in the traits of plant community composition, using the Grazing Exclosure (GEx) database.
+
+## **Pulication**
+
+*A manuscript based on this work is currently being finalized for submission.*
+
+
+## Photos
+
+```{r}
+#| echo: false
+#| output: asis
+source("../gallery.R")
+gallery("photos", "grid")
+```

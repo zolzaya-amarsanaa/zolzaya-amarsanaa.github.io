@@ -1,0 +1,51 @@
+/*-- scss:defaults --*/
+
+// Light theme: colors only. Fonts and layout are in hero.scss.
+// https://quarto.org/docs/output-formats/html-themes.html#sass-variables
+
+$body-bg: #fbfaf6;
+$body-color: rgb(55, 58, 60);
+$link-color: darkgreen;
+
+
+
+/*-- scss:rules --*/
+
+// full-page photo behind everything
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: #fbfaf6;                 /* sky color, fills any gaps */
+  background-image: url("images/background-light.png");
+  background-size: cover;
+  background-position: center bottom;        /* keeps the grass at the bottom */
+  background-repeat: no-repeat;
+  image-rendering: pixelated;                /* keeps pixel edges sharp when scaled */
+}
+
+// a soft panel so text stays readable on top of the photo
+main.content {
+  background: rgba(255, 255, 255, 0.7);   /* was probably around 0.85 to 0.9 */
+  border-radius: 12px;
+  padding: 1.5rem 2rem;
+}
+
+span.navbar-title {
+  color: black;
+  transition-duration: 0.5s;
+  &:hover {
+    color: darkgreen;
+    transition-duration: 0.5s;
+  }
+}
+
+// White text on the dark green title banner (light mode only)
+div.description {
+  color: white;
+}
+
+div.quarto-category {
+  color: white;
+}

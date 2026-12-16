@@ -1,0 +1,13 @@
+---
+title: "Fieldwork"
+date-format: "MMM YYYY"
+page-layout: full
+listing:
+  contents: fieldwork
+  type: grid
+  grid-columns: 3
+  sort:  "start desc"
+  categories: true
+  fields: [image, title, date, description, categories]
+title-block-banner: "darkgreen"
+---

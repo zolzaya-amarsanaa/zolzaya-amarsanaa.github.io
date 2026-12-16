@@ -1,0 +1,24 @@
+---
+title: "Aquatic macroinvertebrates of Great Burkhan Khaldun"
+title-block-banner: "darkgreen"
+description: "Sampling macroinvertebrates and measuring water quality in the Great Burkhan Khaldun sacred landscape."
+start: 2021-09-01
+image: cover.JPG
+categories: [Mongolia, Freshwater]
+---
+
+- **Role:** Research assistant
+- **Organization:** Administration Office of the World Heritage Great Burkhan Khaldun and its Surrounding Sacred Landscape
+- **Project:** Community structure of aquatic macroinvertebrates in Great Burkhan Khaldun Mountain and its surrounding sacred landscape
+- **When:** September 2021
+- **Where:** Great Burkhan Khaldun Mountain and its surrounding sacred landscape, Mongolia
+- **What I did:** Collected macroinvertebrate samples and measured water quality.
+
+## Photos
+
+```{r}
+#| echo: false
+#| output: asis
+source("../gallery.R")
+gallery("photos")
+```

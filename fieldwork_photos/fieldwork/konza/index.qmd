@@ -1,0 +1,25 @@
+---
+title: "Konza Prairie Biological Station, Kansas"
+title-block-banner: "darkgreen"
+description: "Assisting with soil sampling and plant community surveys on the tallgrass prairie."
+start: 2025-06-01
+image: cover.jpg
+categories: [USA, Plants, Soil]
+---
+
+- **Role:** Research assistant
+- **Organization:** University of North Carolina at Greensboro
+- **Project:** Field research at Konza Prairie Biological Station
+- **When:** June 2025
+- **Where:** Konza Prairie Biological Station, Kansas, USA
+- **What I did:** Helped collect soil samples and recorded plant
+  community data for a lab member's project.
+
+## Photos
+
+```{r}
+#| echo: false
+#| output: asis
+source("../gallery.R")
+gallery("photos")
+```

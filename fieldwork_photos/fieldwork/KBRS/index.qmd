@@ -1,0 +1,30 @@
+---
+title: "Khurkh Bird Ringing Station, fall season"
+title-block-banner: "darkgreen"
+description: "Banding passerine birds during the fall season at the Khurkh Bird Ringing Station."
+start: 2020-08-01
+image: cover.jpg
+categories: [Mongolia, Birds]
+---
+
+- **Role:** Passerine bird bander, research assistant
+- **Organization:** Wildlife Science and Conservation Center of Mongolia
+- **Project:** Fall Season of Khurkh Bird Ringing Station
+- **When:** August 2020
+- **Where:** Khurkh Bird Ringing Station, Khentii Province, Mongolia
+- **What I did:** Banded (ringed) passerine birds at the ringing station. 
+
+This was my first fieldwork, and it's where I began to enjoy my major.
+I held a wild bird in my hand for the first time, and I learned the basics
+of scientific species names and of long-term monitoring and conservation.
+I also saw predation up close: small birds caught in the nets were
+sometimes eaten while still entangled, which fascinated me.
+
+## Photos
+
+```{r}
+#| echo: false
+#| output: asis
+source("../gallery.R")
+gallery("photos")
+```

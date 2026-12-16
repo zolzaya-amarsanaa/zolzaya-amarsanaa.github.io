@@ -1,21 +1,51 @@
 ---
 title: "About me"
-title-block-banner: "darkgreen"
-#subtitle: "Data Scientist"
-# `profile.jpg` photo by Jan Tinneberg on https://unsplash.com
-image: profile.jpg
-about: # https://quarto.org/docs/websites/website-about.html
-  template: solana
-  image-width: 20em
-  links:
-    - icon: github
-      text: Github
-      href: https://github.com/zolzaya-13
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/zolzaya13/
+pagetitle: "Zolzaya Amarsanaa"
+page-layout: full
+title-block-style: none
+body-classes: has-hero
 ---
+<div class="hero">
+  <h1>About me</h1>
+</div>
 
-Born and raised in Mongolia and recently completed a Master's degree in the Koerner Biodiversity Lab at the University of North Carolina at Greensboro.
 
-My thesis research focused primarily on understanding how large herbivores impact the forage quality of grasslands globally through changes in the traits of plant community composition.
+
+:::: {.columns .about-body}
+
+::: {.column width="50%"}
+
+Hello, I am Zola! I'm an ecologist from Mongolia who studies how large herbivores shape grassland vegetation. I recently completed a Master's degree in the [Koerner Biodiversity Lab](https://koernerlab.weebly.com/) at the University of North Carolina at Greensboro.
+
+I grew up in Mongolia and earned my Bachelor's and Master's degrees in Ecology at the National University of Mongolia. There I gained broad field experience, from birds and small mammals to freshwater
+invertebrates and soils.
+
+You can read more about my work on the [Research](research_page/index.html) page,
+browse my [Fieldwork](fieldwork_photos/index.html), or [get in touch](mailto:zolzaya.amarsanaa13@gmail.com).
+
+Outside research, I enjoy cooking, spending time outdoors with my family, and trying new hobbies.
+
+<div class="card-row">
+  <a class="card" href="research_page/index.html">
+    <h3>Education</h3>
+  </a>
+  <a class="card" href="fieldwork_photos/index.html">
+    <h3>Fieldwork</h3>
+  </a>
+  <a class="card" href="cv/index.html">
+    <h3>CV</h3>
+  </a>
+</div>
+
+:::
+::: {.column width="10%"}
+:::
+
+::: {.column width="30%"}
+![](profile.jpg){.profile-img}
+
+
+:::
+
+::::
+
