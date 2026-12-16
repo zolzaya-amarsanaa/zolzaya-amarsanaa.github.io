@@ -42,12 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
 <link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-7d6a9425ed622c8543a4d4743e568b8a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-1a4c83be6f237e3c8a2bcf43f8001765.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/bootstrap/bootstrap-dark-1e683ef0302a30b854e855c5baac0d70.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-7d6a9425ed622c8543a4d4743e568b8a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script src="../../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
@@ -71,7 +69,7 @@ ul.task-list li input[type="checkbox"] {
 <style>
 
       .quarto-title-block .quarto-title-banner {
-        background: darkgreen;
+        background: #1B2538;
       }
 </style>
 <style>
@@ -87,7 +85,7 @@ ul.task-list li input[type="checkbox"] {
 <meta property="og:image:width" content="4032">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed fullcontent quarto-dark"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -236,10 +234,9 @@ ul.task-list li input[type="checkbox"] {
         changeGiscusTheme();
       }
     };
-    const authorPrefersDark = false;
-    const darkModeDefault = authorPrefersDark;
-      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
-      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    const authorPrefersDark = true;
+    const queryPrefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+    const darkModeDefault = queryPrefersDark.matches;
     let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
     // Dark / light mode switch
     window.quartoToggleColorScheme = () => {
@@ -251,6 +248,15 @@ ul.task-list li input[type="checkbox"] {
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
     };
+    queryPrefersDark.addEventListener("change", e => {
+      if(window.localStorage.getItem("quarto-color-scheme") !== null)
+        return;
+      const alternate = e.matches
+      toggleColorMode(alternate);
+      refreshSafariScrollbar();
+      localAlternateSentinel = e.matches ? 'alternate' : 'default'; // this is used alongside local storage!
+      toggleGiscusIfUsed(alternate, darkModeDefault);
+    });
     // Switch to dark mode if need be
     if (hasAlternateSentinel()) {
       toggleColorMode(true);
@@ -395,17 +401,17 @@ ul.task-list li input[type="checkbox"] {
 .carousel-item img { height: 70vh; object-fit: contain; background: #111; }
 </style>
 <div class="photo-grid">
-<p><a href="photos/cover.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-1;" data-gallery="photos"><img src="photos/cover.jpg" class="img-fluid"></a></p>
-<p><a href="photos/IMG_0016.JPG" class="lightbox" data-glightbox="description: .lightbox-desc-2;" data-gallery="photos"><img src="photos/IMG_0016.JPG" class="img-fluid"></a></p>
-<p><a href="photos/IMG_0180.JPG" class="lightbox" data-glightbox="description: .lightbox-desc-3;" data-gallery="photos"><img src="photos/IMG_0180.JPG" class="img-fluid"></a></p>
-<p><a href="photos/IMG_8897.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-4;" data-gallery="photos"><img src="photos/IMG_8897.jpg" class="img-fluid"></a></p>
-<p><a href="photos/IMG_8913.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-5;" data-gallery="photos"><img src="photos/IMG_8913.jpg" class="img-fluid"></a></p>
-<p><a href="photos/IMG_9857.JPG" class="lightbox" data-glightbox="description: .lightbox-desc-6;" data-gallery="photos"><img src="photos/IMG_9857.JPG" class="img-fluid"></a></p>
-<p><a href="photos/IMG_9876.JPG" class="lightbox" data-glightbox="description: .lightbox-desc-7;" data-gallery="photos"><img src="photos/IMG_9876.JPG" class="img-fluid"></a></p>
-<p><a href="photos/IMG_9962 (1).JPG" class="lightbox" data-glightbox="description: .lightbox-desc-8;" data-gallery="photos"><img src="photos/IMG_9962 (1).JPG" class="img-fluid"></a></p>
-<p><a href="photos/IMG_9968.JPG" class="lightbox" data-glightbox="description: .lightbox-desc-9;" data-gallery="photos"><img src="photos/IMG_9968.JPG" class="img-fluid"></a></p>
-<p><a href="photos/IMG_9982.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-10;" data-gallery="photos"><img src="photos/IMG_9982.jpg" class="img-fluid"></a></p>
-<p><a href="photos/pxl-20230629-040644304-orig_orig.jpg" class="lightbox" data-glightbox="description: .lightbox-desc-11;" data-gallery="photos"><img src="photos/pxl-20230629-040644304-orig_orig.jpg" class="img-fluid"></a></p>
+<p><a href="photos/cover.jpg" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-1;"><img src="photos/cover.jpg" class="img-fluid"></a></p>
+<p><a href="photos/IMG_0016.JPG" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-2;"><img src="photos/IMG_0016.JPG" class="img-fluid"></a></p>
+<p><a href="photos/IMG_0180.JPG" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-3;"><img src="photos/IMG_0180.JPG" class="img-fluid"></a></p>
+<p><a href="photos/IMG_8897.jpg" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-4;"><img src="photos/IMG_8897.jpg" class="img-fluid"></a></p>
+<p><a href="photos/IMG_8913.jpg" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-5;"><img src="photos/IMG_8913.jpg" class="img-fluid"></a></p>
+<p><a href="photos/IMG_9857.JPG" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-6;"><img src="photos/IMG_9857.JPG" class="img-fluid"></a></p>
+<p><a href="photos/IMG_9876.JPG" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-7;"><img src="photos/IMG_9876.JPG" class="img-fluid"></a></p>
+<p><a href="photos/IMG_9962 (1).JPG" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-8;"><img src="photos/IMG_9962 (1).JPG" class="img-fluid"></a></p>
+<p><a href="photos/IMG_9968.JPG" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-9;"><img src="photos/IMG_9968.JPG" class="img-fluid"></a></p>
+<p><a href="photos/IMG_9982.jpg" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-10;"><img src="photos/IMG_9982.jpg" class="img-fluid"></a></p>
+<p><a href="photos/pxl-20230629-040644304-orig_orig.jpg" class="lightbox" data-gallery="photos" data-glightbox="description: .lightbox-desc-11;"><img src="photos/pxl-20230629-040644304-orig_orig.jpg" class="img-fluid"></a></p>
 </div>
 
 
