@@ -9,5 +9,5 @@ listing:
   sort:  "start desc"
   categories: true
   fields: [image, title, date, description, categories]
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 ---

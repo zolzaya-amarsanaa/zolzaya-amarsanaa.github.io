@@ -1,6 +1,6 @@
 ---
 title: "STEPP-NET: small mammal sampling"
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 description: "Small mammal field sampling and specimen processing for the Steppe Parasite Networks project."
 start: 2023-06-01
 image: cover.JPG

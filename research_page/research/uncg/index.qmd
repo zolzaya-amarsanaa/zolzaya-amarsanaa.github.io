@@ -1,6 +1,6 @@
 ---
 title: "University of North Carolina at Greensboro"
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 description: "MS in Biology"
 order: 1
 image: cover.PNG
@@ -17,7 +17,7 @@ lightbox: true
 
 I studied how grazers impact the forage quality of grasslands globally through changes in the traits of plant community composition, using the Grazing Exclosure (GEx) database.
 
-## **Pulication**
+## **Publication**
 
 *A manuscript based on this work is currently being finalized for submission.*
 

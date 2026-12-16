@@ -3,8 +3,8 @@
 // Light theme: colors only. Fonts and layout are in hero.scss.
 // https://quarto.org/docs/output-formats/html-themes.html#sass-variables
 
-$body-bg: #fbfaf6;
-$body-color: rgb(55, 58, 60);
+$body-bg: white;
+$body-color: rgb(5, 58, 60);
 $link-color: darkgreen;
 
 
@@ -17,7 +17,7 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background-color: #fbfaf6;                 /* sky color, fills any gaps */
+  background-color: white;                 /* sky color, fills any gaps */
   background-image: url("images/background-light.png");
   background-size: cover;
   background-position: center bottom;        /* keeps the grass at the bottom */
@@ -27,7 +27,7 @@ body::before {
 
 // a soft panel so text stays readable on top of the photo
 main.content {
-  background: rgba(255, 255, 255, 0.7);   /* was probably around 0.85 to 0.9 */
+  background: rgba(255, 255, 255, 0.6);   /* was probably around 0.85 to 0.9 */
   border-radius: 12px;
   padding: 1.5rem 2rem;
 }

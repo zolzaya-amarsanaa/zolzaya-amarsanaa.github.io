@@ -1,6 +1,6 @@
 ---
 title: "Konza Prairie Biological Station, Kansas"
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 description: "Assisting with soil sampling and plant community surveys on the tallgrass prairie."
 start: 2025-06-01
 image: cover.jpg

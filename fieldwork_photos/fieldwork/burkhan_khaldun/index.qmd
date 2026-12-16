@@ -1,6 +1,6 @@
 ---
 title: "Aquatic macroinvertebrates of Great Burkhan Khaldun"
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 description: "Sampling macroinvertebrates and measuring water quality in the Great Burkhan Khaldun sacred landscape."
 start: 2021-09-01
 image: cover.JPG

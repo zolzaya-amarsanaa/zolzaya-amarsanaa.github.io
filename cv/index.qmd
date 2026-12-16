@@ -2,7 +2,7 @@
 title: "Curriculum vitæ"
 description: "Zolzaya's CV"
 date: 2026-12-01
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 published-title: "CV last updated"
 cv:
   pdf: "2026-12-01_Amarsanaa-cv.pdf"

@@ -1,6 +1,6 @@
 ---
 title: "Biodiversity summer training course, Trans Gobi Desert"
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 description: "Summer training course on biodiversity in the Trans Gobi Desert of Mongolia."
 start: 2021-05-01
 image: cover.JPG

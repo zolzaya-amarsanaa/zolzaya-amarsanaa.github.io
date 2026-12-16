@@ -1,6 +1,6 @@
 ---
 title: "Khurkh Bird Ringing Station, fall season"
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 description: "Banding passerine birds during the fall season at the Khurkh Bird Ringing Station."
 start: 2020-08-01
 image: cover.jpg

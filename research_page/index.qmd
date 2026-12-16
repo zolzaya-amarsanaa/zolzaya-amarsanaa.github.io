@@ -10,7 +10,7 @@ listing:
   table-hover: true
   categories: false
 page-layout: full
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 # title-block-style: none
 # body-classes: has-hero
 ---

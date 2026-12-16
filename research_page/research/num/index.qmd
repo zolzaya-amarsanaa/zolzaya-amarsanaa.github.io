@@ -1,6 +1,6 @@
 ---
 title: "National University of Mongolia"
-title-block-banner: "darkgreen"
+title-block-banner: "#1B2538"
 description: "BS and MS in Ecology"
 order: 2
 image: cover.PNG

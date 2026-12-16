@@ -45,9 +45,10 @@ website:
 
 format:
   html:
+  respect-user-color-scheme: true
     theme:
-      light: [cosmo, hero.scss, theme-light.scss]
       dark:  [cosmo, hero.scss, theme-dark.scss]
+      light: [cosmo, hero.scss, theme-light.scss]
     grid:
       sidebar-width: 200px
       body-width: 1200px
