@@ -45,7 +45,7 @@ website:
 
 format:
   html:
-  respect-user-color-scheme: true
+    respect-user-color-scheme: true
     theme:
       dark:  [cosmo, hero.scss, theme-dark.scss]
       light: [cosmo, hero.scss, theme-light.scss]
