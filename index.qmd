@@ -26,12 +26,6 @@ browse my [Fieldwork](fieldwork_photos/index.html), or [get in touch](mailto:zol
 Outside research, I enjoy cooking, spending time outdoors with my family, and trying new hobbies.
 
 <div class="card-row">
-  <a class="card" href="research_page/index.html">
-    <h3>Education</h3>
-  </a>
-  <a class="card" href="fieldwork_photos/index.html">
-    <h3>Fieldwork</h3>
-  </a>
   <a class="card" href="cv/index.html">
     <h3>CV</h3>
   </a>
